@@ -13,7 +13,6 @@ import java.util.List;
 
 @Repository
 @RequiredArgsConstructor
-@Primary
 public class JdbcItemRepository implements ItemRepository {
 
     private final JdbcTemplate jdbcTemplate;
